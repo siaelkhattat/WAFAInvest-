@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="fc75325d-de78-4473-ba2a-042c0064ba44" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/WAFAInvest .iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/ui.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/attijari.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/raw/ammc/docs/Guide de l'investisseur -PEA-Vfr-web_0.pdf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/raw/ammc/docs/Guide_choix de placements.pdf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/raw/ammc/docs/Marché des capitaux- Les principaux placements et leurs caractéristiques.pdf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/raw/ammc/docs/RAPPORT PROFIL DES INVESTISSEURS VFR T4 25 V1903_0.pdf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/raw/attijari/docs/050-m-fevrier2026-attijarigold.pdf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/raw/attijari/docs/102-h-10042026-attijariactions.pdf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/raw/attijari/docs/23-000349-AFF-Affiche tarification 2023(60x80)VF-V4_0.pdf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/raw/attijari/docs/ATTIJARI ACTIONS_FS_11-2009_2_0_0.pdf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/raw/attijari/docs/ATTIJARI DIVERSIFIE_FS_11-2009_0_1_0_0.pdf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/raw/attijari/docs/ATTIJARI TRESORERIE_FS_11-2018_1_0_1_0.pdf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/raw/attijari/docs/Amundi-obligation c'est quoi_Mai 2024 VF.pdf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/raw/attijari/docs/Fiche Produit Atti Actions 90% MASI_2.pdf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/raw/attijari/docs/Fiche Produit Atti Gold.pdf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/raw/bank_al_maghrib/docs/Présentation parlement Investissement 15 Fev 2022-FR.pdf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/raw/bank_al_maghrib/docs/RSF 2024.pdf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/requierements.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/embeddings/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/embeddings/embedder.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/embeddings/reranker.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/embeddings/store.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/ingestion/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/ingestion/chunkers.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/ingestion/classifiers.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/ingestion/cleaners.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/ingestion/loaders.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/pipeline.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/rag/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/rag/chain.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/rag/chat.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/rag/memory.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/rag/prompt.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/rag/retriever.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web_scraping/attijari.py" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 4
+}</component>
+  <component name="ProjectId" id="3CfAsFTfWbcMHCyHB3suzSwsxwV" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Python.attijari.executor": "Run",
+    "Python.full_processing_fipeline.executor": "Run",
+    "Python.json_to_text.executor": "Run",
+    "Python.main.executor": "Run",
+    "Python.pipeline.executor": "Run",
+    "Python.test.executor": "Run",
+    "Python.visualize.executor": "Run",
+    "Python.web_scraping.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "git-widget-placeholder": "main",
+    "last_opened_file_path": "/Users/mac/PycharmProjects/firstone/WAFAInvest "
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$" />
+      <recent name="$PROJECT_DIR$/src/ingestion" />
+      <recent name="$PROJECT_DIR$/data/raw/attijari/docs" />
+      <recent name="$PROJECT_DIR$/data/raw/bank_al_maghrib/docs" />
+      <recent name="$PROJECT_DIR$/data/raw/ammc/docs" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/visualiser_le_json_enTXT/Resultat" />
+      <recent name="$PROJECT_DIR$/visualiser_le_json_enTXT" />
+      <recent name="$PROJECT_DIR$/web_scraping" />
+      <recent name="$PROJECT_DIR$/for_ammc" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-98f27166c754-ba05f1cad1b1-com.jetbrains.pycharm.community.sharedIndexes.bundled-PC-242.21829.153" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="fc75325d-de78-4473-ba2a-042c0064ba44" name="Changes" comment="" />
+      <created>1776766455700</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1776766455700</updated>
+    </task>
+    <servers />
+  </component>
+</project>
